@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---- Page Background ---- */
+.app.dark {
+    background: #0f0f0f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app.light {
+    background: #e8e8e8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---- Card ---- */
+.app.dark .card {
+    background: #1c1c1c;
+    border-radius: 16px;
+    padding: 36px;
+    width: 420px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.app.light .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 36px;
+    width: 420px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ---- Heading ---- */
+.app.dark .heading {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.app.light .heading {
+    color: #111111;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ---- Theme Buttons ---- */
+.themeButtons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.lightBtn {
+    padding: 8px 24px;
+    border: 2px solid #111;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #111111;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.lightBtn:hover {
+    background: #111;
+    color: #fff;
+}
+
+.darkBtn {
+    padding: 8px 24px;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    background: #111111;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.darkBtn:hover {
+    background: #ffffff;
+    color: #111;
+}
+
+/* ---- Form ---- */
+.formWeather {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.app.dark .formWeather label {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.app.light .formWeather label {
+    color: #555555;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.app.dark .formWeather input {
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #333333;
+    background: #2a2a2a;
+    color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.app.dark .formWeather input:focus {
+    border-color: #555555;
+}
+
+.app.light .formWeather input {
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #cccccc;
+    background: #f5f5f5;
+    color: #111111;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.app.light .formWeather input:focus {
+    border-color: #999999;
+}
+
+/* ---- Submit Button ---- */
+.app.dark .submitButton {
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #111111;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.app.dark .submitButton:hover {
+    background: #dddddd;
+}
+
+.app.light .submitButton {
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #111111;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.app.light .submitButton:hover {
+    background: #333333;
+}
+
+.submitButton:active {
+    transform: scale(0.98);
+}
+
+/* ---- Output ---- */
+.outputWeather {
+    margin-top: 28px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.app.dark .outputWeather {
+    border: 1px solid #2a2a2a;
+}
+
+.app.light .outputWeather {
+    border: 1px solid #dddddd;
+}
+
+.weatherRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+}
+
+.app.dark .weatherRow {
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.app.light .weatherRow {
+    border-bottom: 1px solid #eeeeee;
+}
+
+.weatherRow:last-child {
+    border-bottom: none;
+}
+
+.app.dark .weatherLabel {
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+.app.light .weatherLabel {
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+.app.dark .weatherValue {
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.app.light .weatherValue {
+    color: #111111;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
